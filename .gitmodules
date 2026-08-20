@@ -1,0 +1,105 @@
+[submodule "Semestre-2/Prestamotaller"]
+	path = Semestre-2/Prestamotaller
+	url = https://github.com/SebastianPG1701/Prestamotaller
+[submodule "Semestre-2/RepuestosTaller"]
+	path = Semestre-2/RepuestosTaller
+	url = https://github.com/SebastianPG1701/RepuestosTaller
+[submodule "Semestre-2/Curso"]
+	path = Semestre-2/Curso
+	url = https://github.com/SebastianPG1701/curso
+[submodule "Semestre-2/RecuperacionTaller"]
+	path = Semestre-2/RecuperacionTaller
+	url = https://github.com/SebastianPG1701/RecuperacionTaller
+[submodule "Semestre-2/Punteros"]
+	path = Semestre-2/Punteros
+	url = https://github.com/SebastianPG1701/punteros
+[submodule "Semestre-2/CalculadoraConPunteros"]
+	path = Semestre-2/CalculadoraConPunteros
+	url = https://github.com/SebastianPG1701/calculadora-con-punteros
+[submodule "Semestre-2/Tickets"]
+	path = Semestre-2/Tickets
+	url = https://github.com/SebastianPG1701/Tickets
+[submodule "Semestre-2/Tickets_2"]
+	path = Semestre-2/Tickets_2
+	url = https://github.com/SebastianPG1701/Ticketsss
+[submodule "Semestre-2/Tickets_3"]
+	path = Semestre-2/Tickets_3
+	url = https://github.com/SebastianPG1701/TicketsArchivos
+[submodule "Semestre-2/Inventario_F"]
+	path = Semestre-2/Inventario_F
+	url = https://github.com/SebastianPG1701/InventariooF
+[submodule "Semestre-3/Progra2"]
+	path = Semestre-3/Progra2
+	url = https://github.com/SebastianPG1701/Progra-2
+[submodule "Semestre-3/Proyecto3s"]
+	path = Semestre-3/Proyecto3s
+	url = https://github.com/SebastianPG1701/Proyecto3S
+[submodule "Semestre-3/ClasesDeMetodos"]
+	path = Semestre-3/ClasesDeMetodos
+	url = https://github.com/SebastianPG1701/TallerdeClases-Metodos-Objetos
+[submodule "Semestre-3/ProyectoFinal1"]
+	path = Semestre-3/ProyectoFinal1
+	url = https://github.com/SebastianPG1701/ProyectoFinalUdla
+[submodule "Semestre-3/ProyectoFinal2"]
+	path = Semestre-3/ProyectoFinal2
+	url = https://github.com/SebastianPG1701/ProyectoUdla
+[submodule "Semestre-4/DeberesOpcionales1"]
+	path = Semestre-4/DeberesOpcionales1
+	url = https://github.com/SebastianPG1701/DeberesOpcionalesSP
+[submodule "Semestre-4/DeberesOpcionales2"]
+	path = Semestre-4/DeberesOpcionales2
+	url = https://github.com/SebastianPG1701/DeberesOpcionalSP
+[submodule "Semestre-4/Cine"]
+	path = Semestre-4/Cine
+	url = https://github.com/SebastianPG1701/Cine
+[submodule "Semestre-4/Cine2"]
+	path = Semestre-4/Cine2
+	url = https://github.com/SebastianPG1701/CineB
+[submodule "Semestre-4/TransformersEje"]
+	path = Semestre-4/TransformersEje
+	url = https://github.com/SebastianPG1701/TransformerEje
+[submodule "Semestre-4/PracticaDePruebas"]
+	path = Semestre-4/PracticaDePruebas
+	url = https://github.com/SebastianPG1701/PracticasPruebaP1
+[submodule "Semestre-4/Deberes"]
+	path = Semestre-4/Deberes
+	url = https://github.com/SebastianPG1701/DeberMartes
+[submodule "Semestre-4/PracticasDeClases"]
+	path = Semestre-4/PracticasDeClases
+	url = https://github.com/SebastianPG1701/PracticasClases
+[submodule "Semestre-4/AscendentesPorID"]
+	path = Semestre-4/AscendentesPorID
+	url = https://github.com/SebastianPG1701/AscendentePorID
+[submodule "Semestre-4/DeberAbet"]
+	path = Semestre-4/DeberAbet
+	url = https://github.com/SebastianPG1701/DeberAbet
+[submodule "Semestre-4/AvanceProyecto1"]
+	path = Semestre-4/AvanceProyecto1
+	url = https://github.com/SebastianPG1701/Avance-proyecto-2
+[submodule "Semestre-4/AvanceProyecto2"]
+	path = Semestre-4/AvanceProyecto2
+	url = https://github.com/SebastianPG1701/Avance-proyecto2Bien
+[submodule "Semestre-4/EjerciciosMoto"]
+	path = Semestre-4/EjerciciosMoto
+	url = https://github.com/SebastianPG1701/moto
+[submodule "Semestre-4/TallerdeCLases"]
+	path = Semestre-4/TallerdeCLases
+	url = https://github.com/SebastianPG1701/TallerClase2Pro
+[submodule "Semestre-4/AvancesProyecto1"]
+	path = Semestre-4/AvancesProyecto1
+	url = https://github.com/SebastianPG1701/AvanceProyecto2F
+[submodule "Semestre-4/EjerciciosConArboles"]
+	path = Semestre-4/EjerciciosConArboles
+	url = https://github.com/SebastianPG1701/ConarbolesProyect
+[submodule "Semestre-4/DeberesFinales"]
+	path = Semestre-4/DeberesFinales
+	url = https://github.com/SebastianPG1701/DEBERESEXTRA3PROGRESO
+[submodule "Semestre-6/ModeladoDeSoftware"]
+	path = Semestre-6/ModeladoDeSoftware
+	url = https://github.com/SebastianPG170/DeberModelado
+[submodule "Semestre-4/MatLab"]
+	path = Semestre-4/MatLab
+	url = https://github.com/SebastianPG1701/MAtlab123
+[submodule "Semestre-6/TrabajosEnClase"]
+	path = Semestre-6/TrabajosEnClase
+	url = https://github.com/SebastianPG170/labp
